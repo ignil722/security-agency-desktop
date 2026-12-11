@@ -1,0 +1,6 @@
+/.idea/
+/target/
+/database/*.mv.db
+/database/*.trace.db
+/logs/
+.DS_Store

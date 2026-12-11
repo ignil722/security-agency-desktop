@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Делает доступным тип javafx.geometry.Insets для FXMLLoader -->
+<?import javafx.geometry.Insets?>
+<!-- Делает доступным тип javafx.scene.control.Button для FXMLLoader -->
+<?import javafx.scene.control.Button?>
+<!-- Делает доступным тип javafx.scene.control.Label для FXMLLoader -->
+<?import javafx.scene.control.Label?>
+<!-- Делает доступным тип javafx.scene.control.TextField для FXMLLoader -->
+<?import javafx.scene.control.TextField?>
+<!-- Делает доступным тип javafx.scene.layout.GridPane для FXMLLoader -->
+<?import javafx.scene.layout.GridPane?>
+<!-- Делает доступным тип javafx.scene.layout.HBox для FXMLLoader -->
+<?import javafx.scene.layout.HBox?>
+<!-- Делает доступным тип javafx.scene.layout.VBox для FXMLLoader -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Создаёт корневой VBox и назначает ClientFormController -->
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.securityagency.controller.ClientFormController"
+      spacing="12.0">
+    <!-- Помещает дочерние элементы в область padding родительского контейнера -->
+    <padding>
+        <!-- Объявляет Insets в client-form -->
+        <!-- Задаёт внутренние или внешние отступы контейнера -->
+        <Insets top="16.0" right="16.0" bottom="16.0" left="16.0"/>
+    </padding>
+    <!-- Объявляет GridPane в client-form -->
+    <GridPane hgap="10.0" vgap="10.0">
+        <!-- Объявляет Label в client-form -->
+        <!-- Берёт подпись form.client.firstName из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 0 -->
+        <Label text="%form.client.firstName" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <!-- Объявляет TextField в client-form -->
+        <!-- Идентификатор firstNameField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 0 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <TextField fx:id="firstNameField" prefWidth="260.0" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <!-- Объявляет Label в client-form -->
+        <!-- Берёт подпись form.client.lastName из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 1 -->
+        <Label text="%form.client.lastName" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <!-- Объявляет TextField в client-form -->
+        <!-- Идентификатор lastNameField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 1 -->
+        <TextField fx:id="lastNameField" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <!-- Объявляет Label в client-form -->
+        <!-- Берёт подпись form.client.phone из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 2 -->
+        <Label text="%form.client.phone" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <!-- Объявляет TextField в client-form -->
+        <!-- Идентификатор phoneField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 2 -->
+        <TextField fx:id="phoneField" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <!-- Объявляет Label в client-form -->
+        <!-- Берёт подпись form.client.email из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 3 -->
+        <Label text="%form.client.email" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <!-- Объявляет TextField в client-form -->
+        <!-- Идентификатор emailField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 3 -->
+        <TextField fx:id="emailField" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+    </GridPane>
+    <!-- Объявляет HBox в client-form -->
+    <HBox spacing="8.0">
+        <!-- Объявляет Button в client-form -->
+        <!-- Передаёт событие методу handleSave контроллера -->
+        <!-- Берёт подпись button.save из файлов перевода -->
+        <Button text="%button.save" onAction="#handleSave"/>
+        <!-- Объявляет Button в client-form -->
+        <!-- Передаёт событие методу handleCancel контроллера -->
+        <!-- Берёт подпись button.cancel из файлов перевода -->
+        <Button text="%button.cancel" onAction="#handleCancel"/>
+    </HBox>
+</VBox>

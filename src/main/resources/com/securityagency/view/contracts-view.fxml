@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Делает доступным тип javafx.geometry.Insets для FXMLLoader -->
+<?import javafx.geometry.Insets?>
+<!-- Делает доступным тип javafx.scene.control.Button для FXMLLoader -->
+<?import javafx.scene.control.Button?>
+<!-- Делает доступным тип javafx.scene.control.Label для FXMLLoader -->
+<?import javafx.scene.control.Label?>
+<!-- Делает доступным тип javafx.scene.control.TableColumn для FXMLLoader -->
+<?import javafx.scene.control.TableColumn?>
+<!-- Делает доступным тип javafx.scene.control.TableView для FXMLLoader -->
+<?import javafx.scene.control.TableView?>
+<!-- Делает доступным тип javafx.scene.control.TextField для FXMLLoader -->
+<?import javafx.scene.control.TextField?>
+<!-- Делает доступным тип javafx.scene.layout.BorderPane для FXMLLoader -->
+<?import javafx.scene.layout.BorderPane?>
+<!-- Делает доступным тип javafx.scene.layout.HBox для FXMLLoader -->
+<?import javafx.scene.layout.HBox?>
+<!-- Делает доступным тип javafx.scene.layout.VBox для FXMLLoader -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Создаёт корневой BorderPane и назначает ContractsController -->
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.securityagency.controller.ContractsController">
+    <!-- Помещает дочерние элементы в область top родительского контейнера -->
+    <top>
+        <!-- Объявляет VBox в contracts-view -->
+        <VBox spacing="8.0">
+            <!-- Помещает дочерние элементы в область padding родительского контейнера -->
+            <padding>
+                <!-- Объявляет Insets в contracts-view -->
+                <!-- Задаёт внутренние или внешние отступы контейнера -->
+                <Insets top="12.0" right="12.0" bottom="10.0" left="12.0"/>
+            </padding>
+            <!-- Объявляет Label в contracts-view -->
+            <!-- Берёт подпись label.contracts.section из файлов перевода -->
+            <Label text="%label.contracts.section" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <!-- Объявляет HBox в contracts-view -->
+            <HBox alignment="CENTER_LEFT" spacing="8.0">
+                <!-- Объявляет Label в contracts-view -->
+                <!-- Берёт подпись label.search из файлов перевода -->
+                <Label text="%label.search"/>
+                <!-- Объявляет TextField в contracts-view -->
+                <!-- Идентификатор searchField связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись label.search, label.search.contracts из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TextField fx:id="searchField" accessibleText="%label.search" promptText="%label.search.contracts" prefColumnCount="30"/>
+                <!-- Объявляет Button в contracts-view -->
+                <!-- Идентификатор clearSearchButton связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись button.search.clear из файлов перевода -->
+                <Button fx:id="clearSearchButton" text="%button.search.clear"/>
+                <!-- Объявляет Label в contracts-view -->
+                <!-- Идентификатор searchResultCount связан с одноимённым полем @FXML -->
+                <Label fx:id="searchResultCount"/>
+            </HBox>
+            <!-- Объявляет HBox в contracts-view -->
+            <HBox spacing="8.0">
+                <!-- Объявляет Button в contracts-view -->
+                <!-- Передаёт событие методу handleAdd контроллера -->
+                <!-- Берёт подпись button.add из файлов перевода -->
+                <Button text="%button.add" onAction="#handleAdd"/>
+                <!-- Объявляет Button в contracts-view -->
+                <!-- Передаёт событие методу handleEdit контроллера -->
+                <!-- Берёт подпись button.edit из файлов перевода -->
+                <Button text="%button.edit" onAction="#handleEdit"/>
+                <!-- Объявляет Button в contracts-view -->
+                <!-- Передаёт событие методу handleDelete контроллера -->
+                <!-- Берёт подпись button.delete из файлов перевода -->
+                <Button text="%button.delete" onAction="#handleDelete"/>
+                <!-- Объявляет Button в contracts-view -->
+                <!-- Передаёт событие методу handleRefresh контроллера -->
+                <!-- Берёт подпись button.refresh из файлов перевода -->
+                <Button text="%button.refresh" onAction="#handleRefresh"/>
+                <!-- Объявляет Label в contracts-view -->
+                <!-- Идентификатор contractStatusLabel связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись label.status.ready из файлов перевода -->
+                <Label fx:id="contractStatusLabel" text="%label.status.ready"/>
+            </HBox>
+        </VBox>
+    </top>
+    <!-- Помещает дочерние элементы в область center родительского контейнера -->
+    <center>
+        <!-- Объявляет TableView в contracts-view -->
+        <!-- Идентификатор contractTable связан с одноимённым полем @FXML -->
+        <TableView fx:id="contractTable">
+            <!-- Помещает дочерние элементы в область columns родительского контейнера -->
+            <columns>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор contractIdColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.contractId из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="contractIdColumn" prefWidth="90.0" text="%column.contractId"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор clientNameColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.client из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="clientNameColumn" prefWidth="160.0" text="%column.client"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор guardNameColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.guard из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="guardNameColumn" prefWidth="160.0" text="%column.guard"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор facilityTitleColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.facility из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="facilityTitleColumn" prefWidth="180.0" text="%column.facility"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор startDateColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.startDate из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="startDateColumn" prefWidth="110.0" text="%column.startDate"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор endDateColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.endDate из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="endDateColumn" prefWidth="120.0" text="%column.endDate"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор monthlyFeeColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.monthlyFee из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="monthlyFeeColumn" prefWidth="130.0" text="%column.monthlyFee"/>
+                <!-- Объявляет TableColumn в contracts-view -->
+                <!-- Идентификатор statusColumn связан с одноимённым полем @FXML -->
+                <!-- Берёт подпись column.status из файлов перевода -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <TableColumn fx:id="statusColumn" prefWidth="140.0" text="%column.status"/>
+            </columns>
+            <!-- Помещает дочерние элементы в область BorderPane.margin родительского контейнера -->
+            <BorderPane.margin>
+                <!-- Объявляет Insets в contracts-view -->
+                <!-- Задаёт внутренние или внешние отступы контейнера -->
+                <Insets top="0.0" right="12.0" bottom="12.0" left="12.0"/>
+            </BorderPane.margin>
+        </TableView>
+    </center>
+</BorderPane>

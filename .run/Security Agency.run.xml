@@ -1,0 +1,17 @@
+<!-- Задаёт элемент component в конфигурации Security Agency.run.xml -->
+<component name="ProjectRunConfigurationManager">
+  <!-- Описывает настройки запуска или плагина -->
+  <configuration default="false" name="Security Agency" type="Application" factoryName="Application">
+    <!-- Устанавливает параметр MAIN_CLASS_NAME для IntelliJ IDEA -->
+    <option name="MAIN_CLASS_NAME" value="com.securityagency.app.Launcher" />
+    <!-- Устанавливает параметр WORKING_DIRECTORY для IntelliJ IDEA -->
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <!-- Выбирает Maven-модуль для запуска -->
+    <module name="security-agency-desktop" />
+    <!-- Настраивает действия перед запуском -->
+    <method v="2">
+      <!-- Устанавливает параметр Make для IntelliJ IDEA -->
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

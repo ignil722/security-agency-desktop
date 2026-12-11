@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Описывает сборку и зависимости проекта Maven -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <!-- Задаёт элемент modelVersion>4.0.0</modelVersion в конфигурации pom.xml со значением 4.0.0 -->
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Задаёт элемент groupId>com.securityagency</groupId в конфигурации pom.xml со значением com.securityagency -->
+    <groupId>com.securityagency</groupId>
+    <!-- Задаёт элемент artifactId>security-agency-desktop</artifactId в конфигурации pom.xml со значением security-agency-desktop -->
+    <artifactId>security-agency-desktop</artifactId>
+    <!-- Задаёт элемент version>1.0-SNAPSHOT</version в конфигурации pom.xml со значением 1.0-SNAPSHOT -->
+    <version>1.0-SNAPSHOT</version>
+    <!-- Задаёт элемент name>security-agency-desktop</name в конфигурации pom.xml со значением security-agency-desktop -->
+    <name>security-agency-desktop</name>
+    <!-- Задаёт элемент description>Cross-platform в конфигурации pom.xml со значением Cross-platform desktop application for a security agency. -->
+    <description>Cross-platform desktop application for a security agency.</description>
+
+    <!-- Задаёт элемент properties в конфигурации pom.xml -->
+    <properties>
+        <!-- Задаёт элемент project.build.sourceEncoding>UTF-8</project.build.sourceEncoding в конфигурации pom.xml со значением UTF-8 -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- Задаёт элемент maven.compiler.source>17</maven.compiler.source в конфигурации pom.xml со значением 17 -->
+        <maven.compiler.source>17</maven.compiler.source>
+        <!-- Задаёт элемент maven.compiler.target>17</maven.compiler.target в конфигурации pom.xml со значением 17 -->
+        <maven.compiler.target>17</maven.compiler.target>
+        <!-- Задаёт элемент javafx.version>21.0.2</javafx.version в конфигурации pom.xml со значением 21.0.2 -->
+        <javafx.version>21.0.2</javafx.version>
+    </properties>
+
+    <!-- Задаёт элемент dependencies в конфигурации pom.xml -->
+    <dependencies>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>org.openjfx</groupId в конфигурации pom.xml со значением org.openjfx -->
+            <groupId>org.openjfx</groupId>
+            <!-- Задаёт элемент artifactId>javafx-controls</artifactId в конфигурации pom.xml со значением javafx-controls -->
+            <artifactId>javafx-controls</artifactId>
+            <!-- Задаёт элемент version>${javafx.version}</version в конфигурации pom.xml со значением ${javafx.version} -->
+            <version>${javafx.version}</version>
+        </dependency>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>org.openjfx</groupId в конфигурации pom.xml со значением org.openjfx -->
+            <groupId>org.openjfx</groupId>
+            <!-- Задаёт элемент artifactId>javafx-fxml</artifactId в конфигурации pom.xml со значением javafx-fxml -->
+            <artifactId>javafx-fxml</artifactId>
+            <!-- Задаёт элемент version>${javafx.version}</version в конфигурации pom.xml со значением ${javafx.version} -->
+            <version>${javafx.version}</version>
+        </dependency>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>org.openjfx</groupId в конфигурации pom.xml со значением org.openjfx -->
+            <groupId>org.openjfx</groupId>
+            <!-- Задаёт элемент artifactId>javafx-swing</artifactId в конфигурации pom.xml со значением javafx-swing -->
+            <artifactId>javafx-swing</artifactId>
+            <!-- Задаёт элемент version>${javafx.version}</version в конфигурации pom.xml со значением ${javafx.version} -->
+            <version>${javafx.version}</version>
+        </dependency>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>com.h2database</groupId в конфигурации pom.xml со значением com.h2database -->
+            <groupId>com.h2database</groupId>
+            <!-- Задаёт элемент artifactId>h2</artifactId в конфигурации pom.xml со значением h2 -->
+            <artifactId>h2</artifactId>
+            <!-- Задаёт элемент version>2.2.224</version в конфигурации pom.xml со значением 2.2.224 -->
+            <version>2.2.224</version>
+        </dependency>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>org.slf4j</groupId в конфигурации pom.xml со значением org.slf4j -->
+            <groupId>org.slf4j</groupId>
+            <!-- Задаёт элемент artifactId>slf4j-api</artifactId в конфигурации pom.xml со значением slf4j-api -->
+            <artifactId>slf4j-api</artifactId>
+            <!-- Задаёт элемент version>2.0.12</version в конфигурации pom.xml со значением 2.0.12 -->
+            <version>2.0.12</version>
+        </dependency>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>ch.qos.logback</groupId в конфигурации pom.xml со значением ch.qos.logback -->
+            <groupId>ch.qos.logback</groupId>
+            <!-- Задаёт элемент artifactId>logback-classic</artifactId в конфигурации pom.xml со значением logback-classic -->
+            <artifactId>logback-classic</artifactId>
+            <!-- Задаёт элемент version>1.5.3</version в конфигурации pom.xml со значением 1.5.3 -->
+            <version>1.5.3</version>
+            <!-- Задаёт элемент scope>runtime</scope в конфигурации pom.xml со значением runtime -->
+            <scope>runtime</scope>
+        </dependency>
+        <!-- Подключает библиотеку Maven -->
+        <dependency>
+            <!-- Задаёт элемент groupId>org.junit.jupiter</groupId в конфигурации pom.xml со значением org.junit.jupiter -->
+            <groupId>org.junit.jupiter</groupId>
+            <!-- Задаёт элемент artifactId>junit-jupiter</artifactId в конфигурации pom.xml со значением junit-jupiter -->
+            <artifactId>junit-jupiter</artifactId>
+            <!-- Задаёт элемент version>5.10.2</version в конфигурации pom.xml со значением 5.10.2 -->
+            <version>5.10.2</version>
+            <!-- Задаёт элемент scope>test</scope в конфигурации pom.xml со значением test -->
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <!-- Задаёт элемент build в конфигурации pom.xml -->
+    <build>
+        <!-- Задаёт элемент plugins в конфигурации pom.xml -->
+        <plugins>
+            <!-- Подключает плагин этапа сборки Maven -->
+            <plugin>
+                <!-- Задаёт элемент groupId>org.apache.maven.plugins</groupId в конфигурации pom.xml со значением org.apache.maven.plugins -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <!-- Задаёт элемент artifactId>maven-compiler-plugin</artifactId в конфигурации pom.xml со значением maven-compiler-plugin -->
+                <artifactId>maven-compiler-plugin</artifactId>
+                <!-- Задаёт элемент version>3.13.0</version в конфигурации pom.xml со значением 3.13.0 -->
+                <version>3.13.0</version>
+                <!-- Описывает настройки запуска или плагина -->
+                <configuration>
+                    <!-- Задаёт элемент release>17</release в конфигурации pom.xml со значением 17 -->
+                    <release>17</release>
+                </configuration>
+            </plugin>
+            <!-- Подключает плагин этапа сборки Maven -->
+            <plugin>
+                <!-- Задаёт элемент groupId>org.apache.maven.plugins</groupId в конфигурации pom.xml со значением org.apache.maven.plugins -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <!-- Задаёт элемент artifactId>maven-surefire-plugin</artifactId в конфигурации pom.xml со значением maven-surefire-plugin -->
+                <artifactId>maven-surefire-plugin</artifactId>
+                <!-- Задаёт элемент version>3.2.5</version в конфигурации pom.xml со значением 3.2.5 -->
+                <version>3.2.5</version>
+            </plugin>
+            <!-- Подключает плагин этапа сборки Maven -->
+            <plugin>
+                <!-- Задаёт элемент groupId>org.apache.maven.plugins</groupId в конфигурации pom.xml со значением org.apache.maven.plugins -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <!-- Задаёт элемент artifactId>maven-javadoc-plugin</artifactId в конфигурации pom.xml со значением maven-javadoc-plugin -->
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <!-- Задаёт элемент version>3.7.0</version в конфигурации pom.xml со значением 3.7.0 -->
+                <version>3.7.0</version>
+                <!-- Описывает настройки запуска или плагина -->
+                <configuration>
+                    <!-- Задаёт элемент encoding>UTF-8</encoding в конфигурации pom.xml со значением UTF-8 -->
+                    <encoding>UTF-8</encoding>
+                    <!-- Задаёт элемент docencoding>UTF-8</docencoding в конфигурации pom.xml со значением UTF-8 -->
+                    <docencoding>UTF-8</docencoding>
+                    <!-- Задаёт элемент charset>UTF-8</charset в конфигурации pom.xml со значением UTF-8 -->
+                    <charset>UTF-8</charset>
+                    <!-- Задаёт элемент reportOutputDirectory>${project.basedir}/docs/javadoc</reportOutputDirectory в конфигурации pom.xml со значением ${project.basedir}/docs/javadoc -->
+                    <reportOutputDirectory>${project.basedir}/docs/javadoc</reportOutputDirectory>
+                    <!-- Задаёт элемент destDir>.</destDir в конфигурации pom.xml со значением . -->
+                    <destDir>.</destDir>
+                </configuration>
+            </plugin>
+            <!-- Подключает плагин этапа сборки Maven -->
+            <plugin>
+                <!-- Задаёт элемент groupId>org.openjfx</groupId в конфигурации pom.xml со значением org.openjfx -->
+                <groupId>org.openjfx</groupId>
+                <!-- Задаёт элемент artifactId>javafx-maven-plugin</artifactId в конфигурации pom.xml со значением javafx-maven-plugin -->
+                <artifactId>javafx-maven-plugin</artifactId>
+                <!-- Задаёт элемент version>0.0.8</version в конфигурации pom.xml со значением 0.0.8 -->
+                <version>0.0.8</version>
+                <!-- Описывает настройки запуска или плагина -->
+                <configuration>
+                    <!-- Задаёт элемент mainClass>com.securityagency.app.Launcher</mainClass в конфигурации pom.xml со значением com.securityagency.app.Launcher -->
+                    <mainClass>com.securityagency.app.Launcher</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Делает доступным тип javafx.geometry.Insets для FXMLLoader -->
+<?import javafx.geometry.Insets?>
+<!-- Делает доступным тип javafx.scene.control.ComboBox для FXMLLoader -->
+<?import javafx.scene.control.ComboBox?>
+<!-- Делает доступным тип javafx.scene.control.Label для FXMLLoader -->
+<?import javafx.scene.control.Label?>
+<!-- Делает доступным тип javafx.scene.control.Tab для FXMLLoader -->
+<?import javafx.scene.control.Tab?>
+<!-- Делает доступным тип javafx.scene.control.TabPane для FXMLLoader -->
+<?import javafx.scene.control.TabPane?>
+<!-- Делает доступным тип javafx.scene.layout.BorderPane для FXMLLoader -->
+<?import javafx.scene.layout.BorderPane?>
+<!-- Делает доступным тип javafx.scene.layout.HBox для FXMLLoader -->
+<?import javafx.scene.layout.HBox?>
+<!-- Делает доступным тип javafx.scene.layout.VBox для FXMLLoader -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Создаёт корневой BorderPane и назначает MainController -->
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.securityagency.controller.MainController">
+    <!-- Помещает дочерние элементы в область top родительского контейнера -->
+    <top>
+        <!-- Объявляет VBox в main-view -->
+        <VBox spacing="10.0">
+            <!-- Помещает дочерние элементы в область padding родительского контейнера -->
+            <padding>
+                <!-- Объявляет Insets в main-view -->
+                <!-- Задаёт внутренние или внешние отступы контейнера -->
+                <Insets top="16.0" right="16.0" bottom="12.0" left="16.0"/>
+            </padding>
+            <!-- Объявляет Label в main-view -->
+            <!-- Берёт подпись label.header из файлов перевода -->
+            <Label text="%label.header" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+            <!-- Объявляет Label в main-view -->
+            <!-- Берёт подпись label.subheader из файлов перевода -->
+            <Label text="%label.subheader" style="-fx-font-size: 13px;"/>
+            <!-- Объявляет HBox в main-view -->
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+                <!-- Объявляет Label в main-view -->
+                <!-- Берёт подпись label.locale из файлов перевода -->
+                <Label text="%label.locale"/>
+                <!-- Объявляет ComboBox в main-view -->
+                <!-- Идентификатор localeComboBox связан с одноимённым полем @FXML -->
+                <!-- Передаёт событие методу handleLocaleChange контроллера -->
+                <!-- Размеры задают размещение элемента в окне -->
+                <ComboBox fx:id="localeComboBox" onAction="#handleLocaleChange" prefWidth="170.0"/>
+            </HBox>
+        </VBox>
+    </top>
+    <!-- Помещает дочерние элементы в область center родительского контейнера -->
+    <center>
+        <!-- Объявляет TabPane в main-view -->
+        <TabPane tabClosingPolicy="UNAVAILABLE">
+            <!-- Помещает дочерние элементы в область tabs родительского контейнера -->
+            <tabs>
+                <!-- Объявляет Tab в main-view -->
+                <!-- Берёт подпись tab.contracts из файлов перевода -->
+                <Tab text="%tab.contracts">
+                    <!-- Встраивает contracts-view.fxml вместе с его контроллером -->
+                    <fx:include source="contracts-view.fxml"/>
+                </Tab>
+                <!-- Объявляет Tab в main-view -->
+                <!-- Берёт подпись tab.clients из файлов перевода -->
+                <Tab text="%tab.clients">
+                    <!-- Встраивает clients-view.fxml вместе с его контроллером -->
+                    <fx:include source="clients-view.fxml"/>
+                </Tab>
+                <!-- Объявляет Tab в main-view -->
+                <!-- Берёт подпись tab.guards из файлов перевода -->
+                <Tab text="%tab.guards">
+                    <!-- Встраивает guards-view.fxml вместе с его контроллером -->
+                    <fx:include source="guards-view.fxml"/>
+                </Tab>
+                <!-- Объявляет Tab в main-view -->
+                <!-- Берёт подпись tab.facilities из файлов перевода -->
+                <Tab text="%tab.facilities">
+                    <!-- Встраивает facilities-view.fxml вместе с его контроллером -->
+                    <fx:include source="facilities-view.fxml"/>
+                </Tab>
+            </tabs>
+            <!-- Помещает дочерние элементы в область BorderPane.margin родительского контейнера -->
+            <BorderPane.margin>
+                <!-- Объявляет Insets в main-view -->
+                <!-- Задаёт внутренние или внешние отступы контейнера -->
+                <Insets top="0.0" right="12.0" bottom="12.0" left="12.0"/>
+            </BorderPane.margin>
+        </TabPane>
+    </center>
+</BorderPane>

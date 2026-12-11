@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Описывает настройки запуска или плагина -->
+<configuration>
+    <!-- Определяет получатель журнала Logback -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <!-- Задаёт элемент encoder в конфигурации logback.xml -->
+        <encoder>
+            <!-- Задаёт элемент pattern>%d{yyyy-MM-dd в конфигурации logback.xml со значением %d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n -->
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n</pattern>
+            <!-- Задаёт элемент charset>UTF-8</charset в конфигурации logback.xml со значением UTF-8 -->
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Определяет получатель журнала Logback -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!-- Задаёт элемент file>logs/security-agency.log</file в конфигурации logback.xml со значением logs/security-agency.log -->
+        <file>logs/security-agency.log</file>
+        <!-- Задаёт элемент rollingPolicy в конфигурации logback.xml -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <!-- Задаёт элемент fileNamePattern>logs/security-agency.%d{yyyy-MM-dd}.%i.log</fileNamePattern в конфигурации logback.xml со значением logs/security-agency.%d{yyyy-MM-dd}.%i.log -->
+            <fileNamePattern>logs/security-agency.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <!-- Задаёт элемент maxFileSize>1MB</maxFileSize в конфигурации logback.xml со значением 1MB -->
+            <maxFileSize>1MB</maxFileSize>
+            <!-- Задаёт элемент maxHistory>10</maxHistory в конфигурации logback.xml со значением 10 -->
+            <maxHistory>10</maxHistory>
+        </rollingPolicy>
+        <!-- Задаёт элемент encoder в конфигурации logback.xml -->
+        <encoder>
+            <!-- Задаёт элемент pattern>%d{yyyy-MM-dd в конфигурации logback.xml со значением %d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n -->
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n</pattern>
+            <!-- Задаёт элемент charset>UTF-8</charset в конфигурации logback.xml со значением UTF-8 -->
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Настраивает уровень сообщений выбранного пакета -->
+    <logger name="com.securityagency" level="DEBUG"/>
+
+    <!-- Задаёт элемент root в конфигурации logback.xml -->
+    <root level="INFO">
+        <!-- Передаёт журнал подключённому получателю -->
+        <appender-ref ref="CONSOLE"/>
+        <!-- Передаёт журнал подключённому получателю -->
+        <appender-ref ref="FILE"/>
+    </root>
+</configuration>

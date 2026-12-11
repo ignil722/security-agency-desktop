@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Делает доступным тип javafx.geometry.Insets для FXMLLoader -->
+<?import javafx.geometry.Insets?>
+<!-- Делает доступным тип javafx.scene.control.Button для FXMLLoader -->
+<?import javafx.scene.control.Button?>
+<!-- Делает доступным тип javafx.scene.control.ComboBox для FXMLLoader -->
+<?import javafx.scene.control.ComboBox?>
+<!-- Делает доступным тип javafx.scene.control.Label для FXMLLoader -->
+<?import javafx.scene.control.Label?>
+<!-- Делает доступным тип javafx.scene.control.TextField для FXMLLoader -->
+<?import javafx.scene.control.TextField?>
+<!-- Делает доступным тип javafx.scene.layout.GridPane для FXMLLoader -->
+<?import javafx.scene.layout.GridPane?>
+<!-- Делает доступным тип javafx.scene.layout.HBox для FXMLLoader -->
+<?import javafx.scene.layout.HBox?>
+<!-- Делает доступным тип javafx.scene.layout.VBox для FXMLLoader -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Создаёт корневой VBox и назначает FacilityFormController -->
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.securityagency.controller.FacilityFormController"
+      spacing="12.0">
+    <!-- Помещает дочерние элементы в область padding родительского контейнера -->
+    <padding>
+        <!-- Объявляет Insets в facility-form -->
+        <!-- Задаёт внутренние или внешние отступы контейнера -->
+        <Insets top="16.0" right="16.0" bottom="16.0" left="16.0"/>
+    </padding>
+    <!-- Объявляет GridPane в facility-form -->
+    <GridPane hgap="10.0" vgap="10.0">
+        <!-- Объявляет Label в facility-form -->
+        <!-- Берёт подпись form.facility.title из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 0 -->
+        <Label text="%form.facility.title" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <!-- Объявляет TextField в facility-form -->
+        <!-- Идентификатор titleField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 0 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <TextField fx:id="titleField" prefWidth="300.0" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <!-- Объявляет Label в facility-form -->
+        <!-- Берёт подпись form.facility.address из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 1 -->
+        <Label text="%form.facility.address" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <!-- Объявляет TextField в facility-form -->
+        <!-- Идентификатор addressField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 1 -->
+        <TextField fx:id="addressField" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <!-- Объявляет Label в facility-form -->
+        <!-- Берёт подпись form.facility.securityLevel из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 2 -->
+        <Label text="%form.facility.securityLevel" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <!-- Объявляет ComboBox в facility-form -->
+        <!-- Идентификатор securityLevelComboBox связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 2 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <ComboBox fx:id="securityLevelComboBox" prefWidth="260.0" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    </GridPane>
+    <!-- Объявляет HBox в facility-form -->
+    <HBox spacing="8.0">
+        <!-- Объявляет Button в facility-form -->
+        <!-- Передаёт событие методу handleSave контроллера -->
+        <!-- Берёт подпись button.save из файлов перевода -->
+        <Button text="%button.save" onAction="#handleSave"/>
+        <!-- Объявляет Button в facility-form -->
+        <!-- Передаёт событие методу handleCancel контроллера -->
+        <!-- Берёт подпись button.cancel из файлов перевода -->
+        <Button text="%button.cancel" onAction="#handleCancel"/>
+    </HBox>
+</VBox>

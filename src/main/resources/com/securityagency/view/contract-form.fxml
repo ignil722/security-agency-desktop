@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Делает доступным тип javafx.geometry.Insets для FXMLLoader -->
+<?import javafx.geometry.Insets?>
+<!-- Делает доступным тип javafx.scene.control.Button для FXMLLoader -->
+<?import javafx.scene.control.Button?>
+<!-- Делает доступным тип javafx.scene.control.ComboBox для FXMLLoader -->
+<?import javafx.scene.control.ComboBox?>
+<!-- Делает доступным тип javafx.scene.control.DatePicker для FXMLLoader -->
+<?import javafx.scene.control.DatePicker?>
+<!-- Делает доступным тип javafx.scene.control.Label для FXMLLoader -->
+<?import javafx.scene.control.Label?>
+<!-- Делает доступным тип javafx.scene.control.TextField для FXMLLoader -->
+<?import javafx.scene.control.TextField?>
+<!-- Делает доступным тип javafx.scene.layout.GridPane для FXMLLoader -->
+<?import javafx.scene.layout.GridPane?>
+<!-- Делает доступным тип javafx.scene.layout.HBox для FXMLLoader -->
+<?import javafx.scene.layout.HBox?>
+<!-- Делает доступным тип javafx.scene.layout.VBox для FXMLLoader -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Создаёт корневой VBox и назначает ContractFormController -->
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.securityagency.controller.ContractFormController"
+      spacing="12.0">
+    <!-- Помещает дочерние элементы в область padding родительского контейнера -->
+    <padding>
+        <!-- Объявляет Insets в contract-form -->
+        <!-- Задаёт внутренние или внешние отступы контейнера -->
+        <Insets top="16.0" right="16.0" bottom="16.0" left="16.0"/>
+    </padding>
+    <!-- Объявляет GridPane в contract-form -->
+    <GridPane hgap="10.0" vgap="10.0">
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.client из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 0 -->
+        <Label text="%form.contract.client" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <!-- Объявляет ComboBox в contract-form -->
+        <!-- Идентификатор clientComboBox связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 0 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <ComboBox fx:id="clientComboBox" prefWidth="320.0" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.guard из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 1 -->
+        <Label text="%form.contract.guard" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <!-- Объявляет ComboBox в contract-form -->
+        <!-- Идентификатор guardComboBox связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 1 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <ComboBox fx:id="guardComboBox" prefWidth="320.0" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.facility из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 2 -->
+        <Label text="%form.contract.facility" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <!-- Объявляет ComboBox в contract-form -->
+        <!-- Идентификатор facilityComboBox связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 2 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <ComboBox fx:id="facilityComboBox" prefWidth="320.0" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.startDate из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 3 -->
+        <Label text="%form.contract.startDate" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <!-- Объявляет DatePicker в contract-form -->
+        <!-- Идентификатор startDatePicker связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 3 -->
+        <DatePicker fx:id="startDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.endDate из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 4 -->
+        <Label text="%form.contract.endDate" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+        <!-- Объявляет DatePicker в contract-form -->
+        <!-- Идентификатор endDatePicker связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 4 -->
+        <DatePicker fx:id="endDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.monthlyFee из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 5 -->
+        <Label text="%form.contract.monthlyFee" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+        <!-- Объявляет TextField в contract-form -->
+        <!-- Идентификатор monthlyFeeField связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 5 -->
+        <TextField fx:id="monthlyFeeField" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+        <!-- Объявляет Label в contract-form -->
+        <!-- Берёт подпись form.contract.status из файлов перевода -->
+        <!-- Позиция в GridPane: 0, 6 -->
+        <Label text="%form.contract.status" GridPane.columnIndex="0" GridPane.rowIndex="6"/>
+        <!-- Объявляет ComboBox в contract-form -->
+        <!-- Идентификатор statusComboBox связан с одноимённым полем @FXML -->
+        <!-- Позиция в GridPane: 1, 6 -->
+        <!-- Размеры задают размещение элемента в окне -->
+        <ComboBox fx:id="statusComboBox" prefWidth="240.0" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+    </GridPane>
+    <!-- Объявляет HBox в contract-form -->
+    <HBox spacing="8.0">
+        <!-- Объявляет Button в contract-form -->
+        <!-- Передаёт событие методу handleSave контроллера -->
+        <!-- Берёт подпись button.save из файлов перевода -->
+        <Button text="%button.save" onAction="#handleSave"/>
+        <!-- Объявляет Button в contract-form -->
+        <!-- Передаёт событие методу handleCancel контроллера -->
+        <!-- Берёт подпись button.cancel из файлов перевода -->
+        <Button text="%button.cancel" onAction="#handleCancel"/>
+    </HBox>
+</VBox>
